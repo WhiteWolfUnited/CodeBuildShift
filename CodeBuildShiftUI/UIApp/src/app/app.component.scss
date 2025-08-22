@@ -1,0 +1,66 @@
+:root {
+    --bg: #0f172a;         /* slate-900 */
+    --card: #111827;       /* gray-900 */
+    --text: #e5e7eb;       /* gray-200 */
+    --muted: #9ca3af;      /* gray-400 */
+    --accent: #2563eb;     /* blue-600 */
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    margin: 0;
+    background: radial-gradient(1200px 800px at 10% 10%, #111827, #0b1022 60%, #080d1a);
+    color: var(--text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  }
+  .wrap {
+    min-height: 100%;
+    display: grid;
+    place-items: center;
+    padding: 2rem;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+    padding: 1.25rem 1.5rem;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+    border-radius: 18px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.45);
+    backdrop-filter: blur(6px);
+  }
+  .brand img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    display: block;
+    border-radius: 14px;
+    background: #1f2937; /* gray-800 */
+    padding: 6px;
+  }
+  .text h1 {
+    margin: 0;
+    font-size: clamp(1.6rem, 3vw + 0.5rem, 2.25rem);
+    letter-spacing: 0.2px;
+    line-height: 1.1;
+  }
+  .text p {
+    margin: 4px 0 0;
+    font-size: 0.95rem;
+    color: var(--muted);
+  }
+  .badge {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 999px;
+    border: 1px solid rgba(37,99,235,0.45);
+    color: #bfdbfe;
+    background: linear-gradient(180deg, rgba(37,99,235,0.22), rgba(37,99,235,0.08));
+    margin-top: 0.5rem;
+  }
+  @media (max-width: 500px) {
+    .brand { gap: 0.9rem; padding: 1rem 1.1rem; }
+    .brand img { width: 56px; height: 56px; }
+  }
