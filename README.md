@@ -11,3 +11,5 @@ npm run build   # static site in web/dist
 ```
 
 All site text lives in [`web/src/content.ts`](web/src/content.ts). Lines marked `TODO` are placeholders.
+
+New to the project or to React? Start with [docs/README.md](docs/README.md).
