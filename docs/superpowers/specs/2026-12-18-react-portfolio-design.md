@@ -5,18 +5,21 @@ Replace the near-empty Angular app with a personal portfolio site for CodeBuildS
 (Cloud · Full-Stack · DevOps), built on React + Vite.
 
 ## Goals
-- One-page, dark-themed site: Hero (logo, name, tagline, short intro), About, Skills
-  (grouped Cloud / Full-Stack / DevOps), Projects (cards: title, description, tech, links),
-  Contact (email, GitHub, LinkedIn).
-- Sticky nav that scrolls to each section.
-- All copy lives in one data file (`src/content.ts`) so it can be edited without touching components.
-- Placeholder content until real content is supplied.
+Follows the Claude Doc "CodeBuildShift portfolio plan" (2026-12-16): project-first, every claim checkable.
+- One page, in this order: Hero (name, positioning line, tagline, buttons View projects / Download resume / Contact),
+  Featured projects, Experience timeline, Skills, About, Contact.
+- Project cards: title, one-line problem, role, stack chips, outcome, links, year, status.
+- Skills grouped Cloud & DevOps, Backend, Frontend, Data, AI (empty groups hidden).
+- Light and dark themes, mobile-first, reduced-motion respected, WCAG 2.2 AA intent.
+- All copy in `web/src/content.ts`; real career timeline from the plan doc, TODO placeholders elsewhere.
+- No company figures for Maylane on the public site.
 
 ## Non-goals
 Backend, CMS, blog, routing between pages, contact form.
 
 ## Constraints
 - Delete `CodeBuildShiftUI/` (Angular). Git history keeps it.
+- A plain Vite SPA is not prerendered; case-study pages (later phase) need a prerender step.
 - Reuse `codebuildshift-logo.svg`.
 
 ## Approaches
